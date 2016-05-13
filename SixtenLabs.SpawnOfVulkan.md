@@ -1,0 +1,1 @@
+This is the target project that when usable will become a nuget package that exposes the Vulkan API via this C# dll.
