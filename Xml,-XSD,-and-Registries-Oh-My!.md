@@ -14,4 +14,7 @@ xsd.exe vk.xsd /c
 
 This will create a vk.cs file with all the classes needed to represent the data in vk.xml file.
 
+VulkanSpec.cs has the ability to load the data from the xml file into the object classes we created.
+It takes a type of registry (which was created by our tool and represents the complete object model from the vk.xml).
 
+You can tell it to load this from the file system or directly from the github home of vk.xml. This is controlled in the VulkanSettings.cs class.
