@@ -12,4 +12,4 @@ Here is the rough outline of what is included in the vk.xml
 * feature - Vulkan API interface definitions
 * extensions - Vulkan extension interface definitions
 
-The vk.xml file is parsed and mapped into custom classes using Automapper. These classes are then mapped again to Spawn classes used to generate code files.
+The vk.xml file is parsed and mapped into custom classes using Automapper. These classes are then mapped again to Spawn classes used to generate code files. Two mappings are needed because the first mapping allows for intelligent querying to build the appropriate mappings to the code generator.
